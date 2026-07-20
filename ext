@@ -1,0 +1,15 @@
+{
+  "id": "my.custom.ext.to.plugin",
+  "version": "1.0.0",
+  "name": "My Custom Ext.to Scraper",
+  "description": "My personal coded plugin for indexing ext.to links",
+  "icon": "https://placehold.co",
+  "providers": [
+    {
+      "id": "ext-to-engine",
+      "name": "Ext.to Scraper",
+      "type": "movie,series",
+      "file": "ext_scraper.js"
+    }
+  ]
+}
